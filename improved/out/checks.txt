@@ -1,0 +1,36 @@
+Table2.tex, tier1: 84 of 84 numeric cells equal at the printed digits
+  AI = New Hire col 5: printed 0.000; not counted: no such test in this column (the journal leaves the cell blank)
+  AI = New Hire col 6: printed 0.000; not counted: no such test in this column (the journal leaves the cell blank)
+  AI = New Hire col 7: printed 0.000; not counted: no such test in this column (the journal leaves the cell blank)
+  AI = New Hire col 8: printed 0.000; not counted: no such test in this column (the journal leaves the cell blank)
+MAIN OUTPUT tier1: Table 2 column 1, AI: journal -0.51 (s.e. 0.19, N 660); ours -0.5062 (s.e. 0.1874, N 660); rounds to the printed digits: yes; within 4 percent of 0.51 (0.4896 to 0.5304), same sign: yes; AI = New hire p: journal 0.288, ours 0.2878 -> MATCH
+Table2.tex, tier2: 84 of 84 numeric cells equal at the printed digits
+  AI = New Hire col 5: printed 0.000; not counted: no such test in this column (the journal leaves the cell blank)
+  AI = New Hire col 6: printed 0.000; not counted: no such test in this column (the journal leaves the cell blank)
+  AI = New Hire col 7: printed 0.000; not counted: no such test in this column (the journal leaves the cell blank)
+  AI = New Hire col 8: printed 0.000; not counted: no such test in this column (the journal leaves the cell blank)
+MAIN OUTPUT tier2: Table 2 column 1, AI: journal -0.51 (s.e. 0.19, N 660); ours -0.5062 (s.e. 0.1874, N 660); rounds to the printed digits: yes; within 4 percent of 0.51 (0.4896 to 0.5304), same sign: yes; AI = New hire p: journal 0.288, ours 0.2878 -> MATCH
+TableB16 any_CMF: printed 0.00573, ours 0.00573
+TableB16 any_CMF: printed 0.113, ours 0.11259
+TableB16 any_CMM: printed 0.0881, ours 0.08810
+TableB16 any_CMM: printed 0.104, ours 0.10393
+TableB16 any_CFF: printed -0.256, ours -0.25612
+TableB16 any_CFF: printed 0.105, ours 0.10518
+TableB16 any_CCM: printed 0.154, ours 0.15449
+TableB16 any_CCM: printed 0.112, ours 0.11223
+TableB16 any_CCF: printed 0.0296, ours 0.02958
+TableB16 any_CCF: printed 0.106, ours 0.10569
+TableB16 any_MMF: printed 0.0593, ours 0.05931
+TableB16 any_MMF: printed 0.113, ours 0.11344
+TableB16 any_MFF: printed -0.242, ours -0.24174
+TableB16 any_MFF: printed 0.0877, ours 0.08775
+TableB16 temp_count: printed 2.472, ours 2.47200
+TableB16 temp_count: printed 0.145, ours 0.14518
+TableB16 R2: printed 0.853, ours 0.8529; N: printed 660, ours 660
+TableB16: 18 of 18 cells equal at the printed digits
+Table1B round_diff: printed mean, sd, min, max, N = -0.00, 1.00, -2.12, 2.07, 1320; ours = 0.000, 1.000, -2.123, 2.066, 1320 -> 5 of 5 equal
+Table1B z_game_mean: printed mean, sd, min, max, N = 0.03, 0.68, -2.11, 1.29, 1320; ours = 0.032, 0.675, -2.108, 1.285, 1320 -> 5 of 5 equal
+Collinearity of the skill controls (sample, Phase 3, 660 rows): largest |z_game_mean - (z_game_min + z_game_max)/2| = 5.96e-08
+Omitted as collinear, tier1, by column: pooled Phase 3: z_game_max; pooled 7: z_game_max; pooled 8-11: z_game_max; pooled 12: z_game_max; direct_spillover Phase 3: z_game_max; direct_spillover 7: z_game_max; direct_spillover 8-11: z_game_max; direct_spillover 12: z_game_max
+Omitted as collinear, tier2, by column: pooled Phase 3: z_game_max; pooled 7: z_game_max; pooled 8-11: z_game_max; pooled 12: z_game_max; direct_spillover Phase 3: z_game_max; direct_spillover 7: z_game_max; direct_spillover 8-11: z_game_max; direct_spillover 12: z_game_max
+VERDICT: tier 1 (shipped clean file) MATCH; tier 2 (from the raw files) MATCH

@@ -1,0 +1,4 @@
+Not used: the chain ran on the authors' real public data (CC0), so no made-up test files were needed.
+The checks are in out/chain_checks.txt (translated chain against the authors' shipped temp and clean files) and
+out/checks.txt (Table 2, Table B16 and Table 1B against the authors' result files and the journal).
+Second check, 2026-12-21: test/second_check.py (result in out/second_check.txt) and test/test_stale_tier1.py.

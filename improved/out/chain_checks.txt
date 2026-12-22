@@ -1,0 +1,23 @@
+indiv_difficulty: rows authors 1410, ours 1410, matched on team_id+pair+round 1410
+  round_diff: max abs difference 2.98e-07, rows over 1e-05: 0, missing in one only: 0 -> PASS
+team_skills: rows authors 1335, ours 1335, matched on team_id+pair+round 1335
+  z_game_mean: max abs difference 2.22e-16, rows over 1e-05: 0, missing in one only: 0 -> PASS
+  z_game_min: max abs difference 4.44e-16, rows over 1e-05: 0, missing in one only: 0 -> PASS
+  z_game_max: max abs difference 2.22e-16, rows over 1e-05: 0, missing in one only: 0 -> PASS
+clean_team: rows authors 1410, ours 1410, matched on team_id+pair+round 1410
+  totalingred: max abs difference 0, rows over 1e-05: 0, missing in one only: 0 -> PASS
+  ai: max abs difference 0, rows over 1e-05: 0, missing in one only: 0 -> PASS
+  newhire: max abs difference 0, rows over 1e-05: 0, missing in one only: 0 -> PASS
+  tacit: max abs difference 0, rows over 1e-05: 0, missing in one only: 0 -> PASS
+  phase3: max abs difference 0, rows over 1e-05: 0, missing in one only: 0 -> PASS
+  sample: max abs difference 0, rows over 1e-05: 0, missing in one only: 0 -> PASS
+  round_diff: max abs difference 2.98e-07, rows over 1e-05: 0, missing in one only: 0 -> PASS
+  z_game_mean: max abs difference 2.22e-16, rows over 1e-05: 0, missing in one only: 0 -> PASS
+  z_game_min: max abs difference 4.44e-16, rows over 1e-05: 0, missing in one only: 0 -> PASS
+  z_game_max: max abs difference 2.22e-16, rows over 1e-05: 0, missing in one only: 0 -> PASS
+  phase2score: max abs difference 1.78e-15, rows over 1e-05: 0, missing in one only: 0 -> PASS
+  phase2cfail: max abs difference 4.77e-07, rows over 1e-05: 0, missing in one only: 0 -> PASS
+  cfail: max abs difference 3.81e-07, rows over 1e-05: 0, missing in one only: 0 -> PASS
+  round_diff_low: max abs difference 0, rows over 1e-05: 0, missing in one only: 0 -> PASS
+  round_diff_high: max abs difference 0, rows over 1e-05: 0, missing in one only: 0 -> PASS
+ALL PASS

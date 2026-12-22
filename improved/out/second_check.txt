@@ -1,0 +1,13 @@
+team rows without recipes (do_merge_team_1.do line 29): authors 90, ours 90 -> PASS
+rows without survey, survey rows without ingredients (do_merge_indiv.do lines 28 and 37): authors (2220, 26), ours (2220, 26) -> PASS
+rows without phase 1 games (do_merge_indiv.do line 76): authors 120, ours 120 -> PASS
+rows without round difficulty: the comment in do_merge_indiv.do line 207 says 6, the posted files give 0 -> NOTED (the comment does not describe the posted files; our merged file equals the authors' shipped one)
+skill index, AI (footnote 11): authors 0.37, ours 0.3718 -> PASS
+skill index, new hires (footnote 11): authors 0.33, ours 0.3285 -> PASS
+Table 1B, cells equal at the printed digits: authors 40, ours 40 -> PASS
+Table 2, coefficients with the printed number of stars: authors 24, ours 24 -> PASS
+column 1, AI, statsmodels -0.506168 (0.187414), ours -0.506168 (0.187414) -> PASS
+column 1, AI, leaving out the mean, the minimum or the maximum skill: -0.506168, -0.506168, -0.506168 -> PASS
+INFORMATION: AI without the round difficulty control: -0.6261 (0.2016), N 660
+INFORMATION: AI without the 26 team-rounds whose difficulty is filled with the mean: -0.4770 (0.1967), N 634
+ALL PASS
