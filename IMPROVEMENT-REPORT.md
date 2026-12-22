@@ -103,6 +103,6 @@ The first command needs only the raw files. The second also needs the `Data` fol
 comparison with their intermediate and clean files.
 
 ## 9. Files
-- original/: a note with the address of the authors' package (section 7).
+- The authors' package is not copied here: its address is in section 7.
 - improved/ (the files of this work): `README.md`; `run_all.sh`; `code/`, the scripts; `out/`, the choices, the results
   and the checks; `test/`, the second check and one test; `inputs/SOURCES.tsv`, the list of files to download.
